@@ -61,3 +61,4 @@
     ```
 1. re-build the `war` and redeploy to servlet container
 1. open browser, go to `http://localhost:8080/springmvc-sandbox/helloworld`, you will see `Hello from servlet`
+1. all these source codes are included in branch `minimal-servlet`
