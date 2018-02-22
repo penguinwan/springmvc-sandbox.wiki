@@ -34,6 +34,19 @@
     </web-app>
     ```
 1. add a landing page `index.html` to this web application, without landing page, when user hit the url in the browser, `HTTP 404 not found` will be returned to the user.
+    ```
+    <!DOCTYPE html>
+    <html lang="en">
+    <head>
+        <meta charset="UTF-8">
+        <title>springmvc-sandbox</title>
+    </head>
+    <body>
+    <h1>springmvc-sandbox</h1>
+
+    </body>
+    </html>
+    ```
 1. now you have everything you need in the web application, we will proceed to add build tool to make this project a `war` that is deployable to any servlet container eg: Apache Tomcat
 1. open and edit pom.xml
 1. add `<packaging>war</packaging>`, otherwise the built artifact will be `jar` instead of `war`
